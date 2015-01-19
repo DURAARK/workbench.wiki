@@ -50,7 +50,8 @@ The **application** of these guidelines is in the **responsibility of each contr
 
 ##  Javascript (WP2)
 
-**Coding Guidelines and Linters**
+**Coding Guidelines and Linters**|                   | **C\# Coding Conventions (C\# Programming Guide)** |
+|------------------:|-------------:|
 
 * Crockford's Coding Guidelines <http://javascript.crockford.com/code.html>
 * jslint <http://www.jslint.com/>
@@ -59,6 +60,19 @@ The **application** of these guidelines is in the **responsibility of each contr
 ##  Python (WP3)
 
 **Coding Guidelines and Linters**
+  [`http://javascript.crockford.com/code.html`]: http://javascript.crockford.com/code.html
+    "wikilink"
+  [`http://www.jslint.com/`]: http://www.jslint.com/ "wikilink"
+  [`http://jshint.com/`]: http://jshint.com/ "wikilink"
+  [`https://pypi.python.org/pypi/pep8`]: https://pypi.python.org/pypi/pep8
+    "wikilink"
+  [`http://www.pylint.org/`]: http://www.pylint.org/ "wikilink"
+  [`http://pychecker.sourceforge.net/`]: http://pychecker.sourceforge.net/
+    "wikilink"
+  [`https://github.com/pyflakes/pyflakes/`]: https://github.com/pyflakes/pyflakes/
+    "wikilink"
+  [`https://pypi.python.org/pypi/PythonTidy/`]: https://pypi.python.org/pypi/PythonTidy/
+    "wikilink"
 
 * pep-8 <https://pypi.python.org/pypi/pep8>
 * pylint <http://www.pylint.org/>
@@ -68,8 +82,7 @@ The **application** of these guidelines is in the **responsibility of each contr
 
 ## Java (WP3/WP6)
 
-|                   | **Code Conventions for the Java Programming Language
-(Oracle)** |
+|                   | **Code Conventions for the Java Programming Language (Oracle)** |
 |------------------:|-------------:|
 | Coding Guidelines | <http://www.oracle.com/technetwork/java/codeconv-138413.html> | 
 |                   | **Checkstyle** |
