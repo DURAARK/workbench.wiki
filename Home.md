@@ -6,7 +6,3 @@ This page contains information relevant for developing DuraArk's **Workbench** c
 
 [Tutorials](tutorials)
 
-[M18 Roadmap and TODOs](m18-roadmap)
-
-[Towards portable DuraArk workbench for windows](towards-portable-duraark-workbench-for-windows)
-
