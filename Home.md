@@ -14,3 +14,5 @@ The following tutorials contain all necessary bits and pieces for new developers
 
 [Introduction to the the DURAARK framework (Video tutorial)](http://youtu.be/xO_QlAQTdbQ)
 
+[Coding Guidelines](coding-guidelines)
+
