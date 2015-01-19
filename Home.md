@@ -6,7 +6,7 @@ DURAARK's main functionality is showcased via the **Workbench** web application 
 
 The following tutorials contain all necessary bits and pieces for new developers to dive right into software development.
 
-## Tutorials ##
+## Guides ##
 
 [Setting up the Development Environment](development-environment-setup)
 
