@@ -1,0 +1,90 @@
+###### Coding Rules & Guidelines
+
+The following coding guidelines apply to all software written in the
+DURAARK context. Legacy code (e.g. from previous projects) is explicitly
+excluded from these rules.
+
+The **application** of these guidelines is in the **responsibility of each contributing partner**. On a higher level integration tests will be provided by FhA to ensure the functionality of the functional blocks provided by partners.
+
+##### REST API
+
+|               | Atlassian REST API Design Guidelines version 1 |
+|--------------:|-----------------------------------------------:|
+| Documentation | <https://developer.atlassian.com/display/DOCS/Atlassian+REST+API+Design+Guidelines+version+1>|
+
+##### HTML/CSS/JS
+
+|                   | Google HTML/CSS Style Guide |
+|------------------:|----------------------------:|
+| Coding Guidelines | <http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml> |
+
+##### C++ (WP4/WP5)
+
+|                   | Boost Guides |
+|------------------:|-------------:|
+| Coding Guidelines | <http://www.boost.org/development/requirements.html> | 
+|                   | **uncrustify** |
+| Code Styling      | <http://uncrustify.sourceforge.net/> |
+|                   | **Static program analysis (using clang)** | 
+| Documentation Guidelines | <http://www.boost.org/doc/libs/1_55_0/more/writingdoc/structure.html> |
+|                   | **doxygen** | 
+| Documentation | <http://www.stack.nl/~dimitri/doxygen/> |
+|                   | **libunittest** | 
+| Testing | libunittest <http://sourceforge.net/projects/libunittest/> |
+
+##### C\# (WP2)
+
+| Coding Guidelines | C\# Coding Conventions (C\# Programming Guide)
+\\\\ <http://msdn.microsoft.com/en-us/library/ff926074.aspx> | | Code
+Styling | styleCop \\\\ <http://stylecop.codeplex.com/> | | Code
+Analysis | Visual Studio 2013 Code Analysis (Managed Recommended Rules)
+\\\\ <http://msdn.microsoft.com/en-us/library/dd264893.aspx> | |
+Documentation Guidelines | XML Documentation Comments \\\\
+<http://msdn.microsoft.com/en-us/library/b2s063f7.aspx> | |
+Documentation | doxygen <http://www.stack.nl/~dimitri/doxygen/> | |
+Testing | Microsoft Test Manager \\\\
+<http://msdn.microsoft.com/en-us/library/ms182409(v=vs.120).aspx> |
+
+##### Javascript (WP2)
+
+-   -   Coding Guidelines and Linters\*\*
+
+` * Crockford's Coding Guidelines (`[`http://javascript.crockford.com/code.html`][]`)`\
+` * jslint (`[`http://www.jslint.com/`][]`)`\
+` * jshint (`[`http://jshint.com/`][]
+
+##### Python (WP3)
+
+-   -   Coding Guidelines and Linters\*\*
+
+` * pep-8 (`[`https://pypi.python.org/pypi/pep8`][]`)`\
+` * pylint (`[`http://www.pylint.org/`][]`)`\
+` * pychecker (`[`http://pychecker.sourceforge.net/`][]`)`\
+` * pyflakes (`[`https://github.com/pyflakes/pyflakes/`][]\
+` * PythonTidy (`[`https://pypi.python.org/pypi/PythonTidy/`][]`)`
+
+##### Java (WP3/WP6)
+
+| Coding Guidelines | Code Conventions for the Java Programming Language
+(Oracle) \\\\
+<http://www.oracle.com/technetwork/java/codeconv-138413.html> | | Code
+Styling | Checkstyle \\\\ <http://checkstyle.sourceforge.net/> | | Code
+Analysis | SonarQube <http://www.sonarqube.org/> | | Documentation
+Guidelines | Code Conventions for the Java Programming Language (Oracle)
+\\\\ <http://www.oracle.com/technetwork/java/codeconv-138413.html> | |
+Documentation | doxygen <http://www.stack.nl/~dimitri/doxygen/> | |
+Testing | junit \\\\ <http://junit.org/> |
+
+  [`http://javascript.crockford.com/code.html`]: http://javascript.crockford.com/code.html
+    "wikilink"
+  [`http://www.jslint.com/`]: http://www.jslint.com/ "wikilink"
+  [`http://jshint.com/`]: http://jshint.com/ "wikilink"
+  [`https://pypi.python.org/pypi/pep8`]: https://pypi.python.org/pypi/pep8
+    "wikilink"
+  [`http://www.pylint.org/`]: http://www.pylint.org/ "wikilink"
+  [`http://pychecker.sourceforge.net/`]: http://pychecker.sourceforge.net/
+    "wikilink"
+  [`https://github.com/pyflakes/pyflakes/`]: https://github.com/pyflakes/pyflakes/
+    "wikilink"
+  [`https://pypi.python.org/pypi/PythonTidy/`]: https://pypi.python.org/pypi/PythonTidy/
+    "wikilink"
