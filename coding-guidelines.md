@@ -32,7 +32,8 @@ The **application** of these guidelines is in the **responsibility of each contr
 |                   | **libunittest** | 
 | Testing | libunittest <http://sourceforge.net/projects/libunittest/> |
 
-##### C\# (WP2)
+##  C\# (WP2)
+
 |                   | **C\# Coding Conventions (C\# Programming Guide)** |
 |------------------:|-------------:|
 | Coding Guidelines | <http://msdn.microsoft.com/en-us/library/ff926074.aspx> | 
@@ -47,7 +48,7 @@ The **application** of these guidelines is in the **responsibility of each contr
 |                   | **Microsoft Test Manager** |
 | Testing     | <http://msdn.microsoft.com/en-us/library/ms182409(v=vs.120).aspx> |
 
-##### Javascript (WP2)
+##  Javascript (WP2)
 
 **Coding Guidelines and Linters**
 
@@ -55,38 +56,29 @@ The **application** of these guidelines is in the **responsibility of each contr
 * jslint <http://www.jslint.com/>
 * jshint <http://jshint.com/>
 
-##### Python (WP3)
+##  Python (WP3)
 
--   -   Coding Guidelines and Linters\*\*
+**Coding Guidelines and Linters**
 
-` * pep-8 (`[`https://pypi.python.org/pypi/pep8`][]`)`\
-` * pylint (`[`http://www.pylint.org/`][]`)`\
-` * pychecker (`[`http://pychecker.sourceforge.net/`][]`)`\
-` * pyflakes (`[`https://github.com/pyflakes/pyflakes/`][]\
-` * PythonTidy (`[`https://pypi.python.org/pypi/PythonTidy/`][]`)`
+* pep-8 <https://pypi.python.org/pypi/pep8>
+* pylint <http://www.pylint.org/>
+* pychecker <http://pychecker.sourceforge.net/>
+* pyflakes <https://github.com/pyflakes/pyflakes/>
+* PythonTidy <https://pypi.python.org/pypi/PythonTidy/>
 
-##### Java (WP3/WP6)
+## Java (WP3/WP6)
 
-| Coding Guidelines | Code Conventions for the Java Programming Language
-(Oracle) \\\\
-<http://www.oracle.com/technetwork/java/codeconv-138413.html> | | Code
-Styling | Checkstyle \\\\ <http://checkstyle.sourceforge.net/> | | Code
-Analysis | SonarQube <http://www.sonarqube.org/> | | Documentation
-Guidelines | Code Conventions for the Java Programming Language (Oracle)
-\\\\ <http://www.oracle.com/technetwork/java/codeconv-138413.html> | |
-Documentation | doxygen <http://www.stack.nl/~dimitri/doxygen/> | |
-Testing | junit \\\\ <http://junit.org/> |
-
-  [`http://javascript.crockford.com/code.html`]: http://javascript.crockford.com/code.html
-    "wikilink"
-  [`http://www.jslint.com/`]: http://www.jslint.com/ "wikilink"
-  [`http://jshint.com/`]: http://jshint.com/ "wikilink"
-  [`https://pypi.python.org/pypi/pep8`]: https://pypi.python.org/pypi/pep8
-    "wikilink"
-  [`http://www.pylint.org/`]: http://www.pylint.org/ "wikilink"
-  [`http://pychecker.sourceforge.net/`]: http://pychecker.sourceforge.net/
-    "wikilink"
-  [`https://github.com/pyflakes/pyflakes/`]: https://github.com/pyflakes/pyflakes/
-    "wikilink"
-  [`https://pypi.python.org/pypi/PythonTidy/`]: https://pypi.python.org/pypi/PythonTidy/
-    "wikilink"
+|                   | **Code Conventions for the Java Programming Language
+(Oracle)** |
+|------------------:|-------------:|
+| Coding Guidelines | <http://www.oracle.com/technetwork/java/codeconv-138413.html> | 
+|                   | **Checkstyle** |
+| Code Styling      | <http://checkstyle.sourceforge.net/> |
+|                   | **SonarQube** |
+| Code Analysis     | <http://www.sonarqube.org/> |
+|                   | **Code Conventions for the Java Programming Language (Oracle)** |
+| Documentation Guidelines | <http://www.oracle.com/technetwork/java/codeconv-138413.html> |
+|                   | **doxygen** |
+| Documentation      | <http://www.stack.nl/~dimitri/doxygen/> |
+|                   | **junit** |
+| Testing     | <http://junit.org/> |
