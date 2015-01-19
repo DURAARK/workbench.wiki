@@ -10,8 +10,6 @@ The following tutorials contain all necessary bits and pieces for new developers
 
 [Setting up the Development Environment](development-environment-setup)
 
-[Tutorials](tutorials)
-
 [Communication between Backend Service and UI Module](tutorial-dataflow-service-uimodule)
 
 [Introduction to the the DURAARK framework (Video tutorial)](http://youtu.be/xO_QlAQTdbQ)
