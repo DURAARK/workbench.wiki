@@ -1,4 +1,4 @@
-###### Coding Rules & Guidelines
+# Coding Rules & Guidelines
 
 The following coding guidelines apply to all software written in the
 DURAARK context. Legacy code (e.g. from previous projects) is explicitly
@@ -6,19 +6,19 @@ excluded from these rules.
 
 The **application** of these guidelines is in the **responsibility of each contributing partner**. On a higher level integration tests will be provided by FhA to ensure the functionality of the functional blocks provided by partners.
 
-##### REST API
+##  REST API
 
 |               | Atlassian REST API Design Guidelines version 1 |
 |--------------:|-----------------------------------------------:|
 | Documentation | <https://developer.atlassian.com/display/DOCS/Atlassian+REST+API+Design+Guidelines+version+1>|
 
-##### HTML/CSS/JS
+## HTML/CSS/JS
 
 |                   | Google HTML/CSS Style Guide |
 |------------------:|----------------------------:|
 | Coding Guidelines | <http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml> |
 
-##### C++ (WP4/WP5)
+## C++ (WP4/WP5)
 
 |                   | Boost Guides |
 |------------------:|-------------:|
@@ -33,17 +33,19 @@ The **application** of these guidelines is in the **responsibility of each contr
 | Testing | libunittest <http://sourceforge.net/projects/libunittest/> |
 
 ##### C\# (WP2)
-
-| Coding Guidelines | C\# Coding Conventions (C\# Programming Guide)
-\\\\ <http://msdn.microsoft.com/en-us/library/ff926074.aspx> | | Code
-Styling | styleCop \\\\ <http://stylecop.codeplex.com/> | | Code
-Analysis | Visual Studio 2013 Code Analysis (Managed Recommended Rules)
-\\\\ <http://msdn.microsoft.com/en-us/library/dd264893.aspx> | |
-Documentation Guidelines | XML Documentation Comments \\\\
-<http://msdn.microsoft.com/en-us/library/b2s063f7.aspx> | |
-Documentation | doxygen <http://www.stack.nl/~dimitri/doxygen/> | |
-Testing | Microsoft Test Manager \\\\
-<http://msdn.microsoft.com/en-us/library/ms182409(v=vs.120).aspx> |
+|                   | **C\# Coding Conventions (C\# Programming Guide)** |
+|------------------:|-------------:|
+| Coding Guidelines | <http://msdn.microsoft.com/en-us/library/ff926074.aspx> | 
+|                   | **styleCop** |
+| Code Styling      | <http://stylecop.codeplex.com/> |
+|                   | **Visual Studio 2013 Code Analysis (Managed Recommended Rules)** |
+| Code Analysis | <http://msdn.microsoft.com/en-us/library/dd264893.aspx> | 
+|                   | **XML Documentation Comments** |
+| Documentation Guidelines      | <http://msdn.microsoft.com/en-us/library/b2s063f7.aspx> |
+|                   | **doxygen** |
+| Documentation      | <http://www.stack.nl/~dimitri/doxygen/> |
+|                   | **Microsoft Test Manager** |
+| Testing     | <http://msdn.microsoft.com/en-us/library/ms182409(v=vs.120).aspx> |
 
 ##### Javascript (WP2)
 
