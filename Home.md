@@ -12,3 +12,7 @@ The following tutorials contain all necessary bits and pieces for new developers
 
 [Tutorials](tutorials)
 
+[Communication between Backend Service and UI Module](tutorial-dataflow-service-uimodule)
+
+[Introduction to the the DURAARK framework (Video tutorial)](http://youtu.be/xO_QlAQTdbQ)
+
