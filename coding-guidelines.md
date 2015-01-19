@@ -50,9 +50,6 @@ The **application** of these guidelines is in the **responsibility of each contr
 
 ##  Javascript (WP2)
 
-**Coding Guidelines and Linters**|                   | **C\# Coding Conventions (C\# Programming Guide)** |
-|------------------:|-------------:|
-
 * Crockford's Coding Guidelines <http://javascript.crockford.com/code.html>
 * jslint <http://www.jslint.com/>
 * jshint <http://jshint.com/>
