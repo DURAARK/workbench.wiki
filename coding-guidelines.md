@@ -49,11 +49,11 @@ The **application** of these guidelines is in the **responsibility of each contr
 
 ##### Javascript (WP2)
 
--   -   Coding Guidelines and Linters\*\*
+**Coding Guidelines and Linters**
 
-` * Crockford's Coding Guidelines (`[`http://javascript.crockford.com/code.html`][]`)`\
-` * jslint (`[`http://www.jslint.com/`][]`)`\
-` * jshint (`[`http://jshint.com/`][]
+* Crockford's Coding Guidelines <http://javascript.crockford.com/code.html>
+* jslint <http://www.jslint.com/>
+* jshint <http://jshint.com/>
 
 ##### Python (WP3)
 
